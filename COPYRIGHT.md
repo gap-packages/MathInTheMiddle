@@ -1,6 +1,6 @@
 # Copyright and authors
 
-The principal authors and copyright holder of the MathInTheMiddle
+The principal authors and copyright holders of the MathInTheMiddle
 package, elsewhere in this package referred to as "the MathInTheMiddle
 team", are,
 

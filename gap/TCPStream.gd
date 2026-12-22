@@ -14,7 +14,7 @@ DeclareGlobalFunction("TCP_AddrToString");
 #!  Streams in the category <Ref Filt="IsInputOutputTCPStream"/>
 #!  are created with the help of the function
 #!  <Ref Func="InputOutputTCPStream" Label="for client" /> with
-#!  one or two arguments dependently on whether they will be
+#!  one or two arguments depending on whether they will be
 #!  used in the client or server mode. Examples of their creation
 #!  and usage will be given in subsequent sections.
 DeclareCategory( "IsInputOutputTCPStream", IsInputOutputStream );
